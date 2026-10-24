@@ -8,7 +8,7 @@
 [![STUBs](https://img.shields.io/badge/STUB%20Deficits-0%20Remaining-orange.svg)](#-ペーヤアラpeyy\u0101la省略句の完全無損展開)
 
 > **【言語切替 / Language Navigation / 語言切換】**  
-> 🇯🇵 **[日本語（デフォルト表示）](#-日本語版-japanese)** | 🇬🇧 **[English](#-english-edition)** | 🇨🇳 **[中文版](#-中文版-chinese)**
+> 🇯🇵 **[日本語（デフォルト表示）](#-日本語版-japanese)** | 🇬🇧 **[English](#-english-edition)** | 🇹🇼 **[繁體中文版](#-繁體中文版-traditional-chinese)**
 
 ---
 
@@ -104,8 +104,8 @@ All 5,915 text files have passed rigorous automated verification:
 
 ---
 
-<a id="-中文版-chinese"></a>
-## 🇨🇳 中文版 (Chinese Edition)
+<a id="-繁體中文版-traditional-chinese"></a>
+## 🇹🇼 繁體中文版 (Traditional Chinese Edition)
 
 ### 1. 緣起與歷史底本說明
 本倉庫 **palijp-txt** 收錄日本《南傳大藏經》（由近代佛教學泰斗高楠順次郎博士監修、水野弘元博士等歷時數十載翻譯、大東出版社刊行全 65 卷 70 冊）全藏十三大部派共 **5,915 篇** 之極致善本全文。
