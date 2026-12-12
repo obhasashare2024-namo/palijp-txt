@@ -134,3 +134,10 @@ All 5,915 text files have passed rigorous automated verification:
     url = {https://github.com/obhasashare2024-namo/palijp-txt}
   }
   ```
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
