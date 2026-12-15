@@ -579,7 +579,7 @@ let allIds = Object.keys(DB);
 const $ = (id) => document.getElementById(id);
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 
-const PREF_KEY = "palijp_tts_prefs_v3";
+const PREF_KEY = "palijp_tts_prefs_v4";
 const DEF_1X1  = { mx: 0.6825, my: 0.4225, ex: 0.6830, ey: 0.3860, hx: 0.6830, hy: 0.3620 };
 const DEF_16X9 = { mx: 0.6026, my: 0.4227, ex: 0.6030, ey: 0.3930, hx: 0.6029, hy: 0.3620 };
 const BASE_RATE = 0.85;
@@ -1046,9 +1046,9 @@ function scoreVoice(v, forceF) {
   const lang = (v.lang || "").toLowerCase(), name = (v.name || "").toLowerCase();
   let sc = 0;
   if (lang === "ja-jp" || lang === "ja_jp" || lang === "ja") sc += 120;
-  else if (lang === "zh-tw" || lang === "zh_tw") sc += 60;
-  else if (lang.startsWith("zh")) sc += 40;
+  else if (lang.startsWith("ja")) sc += 100;
   else return -500;
+  if (name.includes("kyoko")) sc += 80;
   if (isFemaleVoice(v)) sc += 50;
   if (name.includes("natural") || name.includes("neural") || name.includes("google")) sc += 15;
   return sc;
@@ -1061,7 +1061,8 @@ function populateVoices() {
   allVoices = list;
   const sel = $("voiceSelect"), prev = tts.voiceURI;
   sel.innerHTML = '<option value="auto">日本語女性音声を自動選択（既定）</option>';
-  const filtered = tts.forceFemale ? allVoices.filter((v) => !isMaleVoice(v)) : allVoices.slice();
+  const jaOnly = allVoices.filter((v) => (v.lang || "").toLowerCase().startsWith("ja"));
+  const filtered = tts.forceFemale ? jaOnly.filter((v) => !isMaleVoice(v)) : jaOnly;
   filtered.sort((a, b) => scoreVoice(b, tts.forceFemale) - scoreVoice(a, tts.forceFemale));
   filtered.forEach((v) => {
     const o = document.createElement("option");
